@@ -1,0 +1,203 @@
+[{
+  "_id": {
+    "$oid": "697f67ac7958e03e0e8e52ff"
+  },
+  "title": "Tarte aux pommes",
+  "ingredients": [
+    {
+      "name": "Pate",
+      "_id": {
+        "$oid": "697f67ac7958e03e0e8e5300"
+      }
+    },
+    {
+      "name": "Pommes",
+      "_id": {
+        "$oid": "697f67ac7958e03e0e8e5301"
+      }
+    },
+    {
+      "name": "Oeuf",
+      "_id": {
+        "$oid": "697f67ac7958e03e0e8e5302"
+      }
+    }
+  ],
+  "instructions": "faire ça \r\net ça et enfin ça",
+  "prepTime": 25,
+  "cookTime": 10,
+  "servings": 4,
+  "difficulty": "moyen",
+  "category": "Dessert",
+  "imageUrl": "/uploads/1769957292113-tarte_pommes.jpg",
+  "author": {
+    "$oid": "693c5abeaf5c301c23e50864"
+  },
+  "createdAt": {
+    "$date": "2026-02-01T14:48:12.162Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-01T14:48:12.162Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697f70939b36f85fba0e0f9a"
+  },
+  "title": "Pain aux noix",
+  "ingredients": [
+    {
+      "name": "Farine",
+      "_id": {
+        "$oid": "6988cd521773445fc223a37a"
+      }
+    },
+    {
+      "name": "Noix",
+      "_id": {
+        "$oid": "6988cd521773445fc223a37b"
+      }
+    },
+    {
+      "name": "sel",
+      "_id": {
+        "$oid": "6988cd521773445fc223a37c"
+      }
+    },
+    {
+      "name": "sucre",
+      "_id": {
+        "$oid": "6988cd521773445fc223a37d"
+      }
+    }
+  ],
+  "instructions": "Faire ça\r\npuis ça \r\net encore ça",
+  "prepTime": 20,
+  "cookTime": 10,
+  "servings": 6,
+  "difficulty": "moyen",
+  "category": "En-cas",
+  "imageUrl": "/uploads/1769959571688-pain_noix.jpg",
+  "author": {
+    "$oid": "693c5abeaf5c301c23e50864"
+  },
+  "createdAt": {
+    "$date": "2026-02-01T15:26:11.731Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-08T17:52:18.836Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "6988acc566eaba3d193236f1"
+  },
+  "title": "Pizza",
+  "ingredients": [
+    {
+      "name": "udhhdi",
+      "_id": {
+        "$oid": "6988acc566eaba3d193236f2"
+      }
+    },
+    {
+      "name": "3 uhiosjiol",
+      "_id": {
+        "$oid": "6988acc566eaba3d193236f3"
+      }
+    },
+    {
+      "name": "6 ushish",
+      "_id": {
+        "$oid": "6988acc566eaba3d193236f4"
+      }
+    },
+    {
+      "name": "400 gr de uhs9opdjopéd",
+      "_id": {
+        "$oid": "6988acc566eaba3d193236f5"
+      }
+    },
+    {
+      "name": "udhidj",
+      "_id": {
+        "$oid": "6988acc566eaba3d193236f6"
+      }
+    },
+    {
+      "name": "2 idhdij",
+      "_id": {
+        "$oid": "6988acc566eaba3d193236f7"
+      }
+    }
+  ],
+  "instructions": "Faites d'abord l'étape 1\r\nPuis la 2 \r\net enfin la 3\r\nbon app !",
+  "prepTime": 36,
+  "cookTime": 19,
+  "servings": 8,
+  "difficulty": "moyen",
+  "category": "Plat principal",
+  "imageUrl": "/uploads/1770564805977-pizza.jpg",
+  "author": {
+    "$oid": "6978e4a4585e822ae59145fa"
+  },
+  "createdAt": {
+    "$date": "2026-02-08T15:33:25.998Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-08T15:33:25.998Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6988ad5a66eaba3d19323775"
+  },
+  "title": "Crêpes",
+  "ingredients": [
+    {
+      "name": "Farine",
+      "_id": {
+        "$oid": "6988af8d66eaba3d1932384b"
+      }
+    },
+    {
+      "name": "Oeufs",
+      "_id": {
+        "$oid": "6988af8d66eaba3d1932384c"
+      }
+    },
+    {
+      "name": "Eau",
+      "_id": {
+        "$oid": "6988af8d66eaba3d1932384d"
+      }
+    },
+    {
+      "name": "Sel",
+      "_id": {
+        "$oid": "6988af8d66eaba3d1932384e"
+      }
+    }
+  ],
+  "instructions": "Etape 1\r\nEtape 2\r\nEtape 3\r\nEtape 4",
+  "prepTime": 15,
+  "cookTime": 7,
+  "servings": 10,
+  "difficulty": "moyen",
+  "category": "Dessert",
+  "imageUrl": "/uploads/1770564954539-crepes.jpg",
+  "author": {
+    "$oid": "6978e6ad585e822ae5914600"
+  },
+  "createdAt": {
+    "$date": "2026-02-08T15:35:54.554Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-08T15:45:17.011Z"
+  },
+  "__v": 2,
+  "description": "C'est une simple recette de crêpes"
+}]

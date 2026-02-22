@@ -1,0 +1,38 @@
+[{
+  "_id": {
+    "$oid": "698a062f486b5d90133d85ab"
+  },
+  "text": "Voilà un commentaire",
+  "user": {
+    "$oid": "6978e4a4585e822ae59145fa"
+  },
+  "recipe": {
+    "$oid": "6988ad5a66eaba3d19323775"
+  },
+  "createdAt": {
+    "$date": "2026-02-09T16:07:11.333Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-09T16:07:11.333Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698a1ad6df53b0a6f5ad3e20"
+  },
+  "text": "Merci pour cette recette, elle est rapide à faire !",
+  "user": {
+    "$oid": "693c5abeaf5c301c23e50864"
+  },
+  "recipe": {
+    "$oid": "6988ad5a66eaba3d19323775"
+  },
+  "createdAt": {
+    "$date": "2026-02-09T17:35:18.765Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-09T17:35:18.765Z"
+  },
+  "__v": 0
+}]

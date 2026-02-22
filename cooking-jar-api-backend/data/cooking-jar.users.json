@@ -1,0 +1,65 @@
+[{
+  "_id": {
+    "$oid": "693c5abeaf5c301c23e50864"
+  },
+  "username": "banana25",
+  "email": "banana.fruit@gmail.com",
+  "password": "$2b$10$MXbE9P5tg236I4KHZlYte.PBhIyzFQC0/oxo/uTHznNjjGtSpSJHK",
+  "createdAt": {
+    "$date": "2025-12-12T18:11:10.872Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-09T13:02:14.183Z"
+  },
+  "__v": 3,
+  "likedRecipes": [
+    {
+      "$oid": "697f448b66c37c90b39dda3f"
+    }
+  ],
+  "favoriteRecipes": [
+    {
+      "$oid": "6988acc566eaba3d193236f1"
+    },
+    {
+      "$oid": "6988ad5a66eaba3d19323775"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e4a4585e822ae59145fa"
+  },
+  "username": "pizzagogo56",
+  "email": "pizza.gogo@gmail.com",
+  "password": "$2b$10$Kc8LP4nPnVJ4qkm4VK/nuus49yDgcWiP5022PM1Qc91fEQGvPhEQy",
+  "likedRecipes": [],
+  "createdAt": {
+    "$date": "2026-01-27T16:15:32.374Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-08T15:33:51.357Z"
+  },
+  "__v": 1,
+  "favoriteRecipes": [
+    {
+      "$oid": "6988acc566eaba3d193236f1"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e6ad585e822ae5914600"
+  },
+  "username": "jusdefruits101",
+  "email": "jus.fruits@gmail.com",
+  "password": "$2b$10$dFA06IM.DOrvqhbCQ9lb1.ZaoSsBkQIKY9c9vcDbGkWSIneyL5tji",
+  "likedRecipes": [],
+  "createdAt": {
+    "$date": "2026-01-27T16:24:13.603Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-27T16:24:13.603Z"
+  },
+  "__v": 0
+}]
